@@ -26,13 +26,13 @@ riscv = { version = "0.16.1", features = ["critical-section-single-hart"] }
 riscv-pac = "0.3.0"
 
 embedded-hal = { version = "1.0.0" }
-embassy-time-driver = { version = "0.2.2", features = [
+embassy-time-driver = { version = "0.2.3", features = [
     "tick-hz-1_000_000",
 ], optional = true }
 embassy-sync = { version = "0.8.0" }
 embassy-futures = { version = "0.1.2" }
 embassy-hal-internal = { version = "0.3.0", default-features = false }
-embassy-time = { version = "0.5.1", optional = true }
+embassy-time = { version = "0.5.2", optional = true }
 embassy-usb-driver = { version = "0.2.2" }
 critical-section = "1.2.0"
 embassy-time-queue-utils = { version = "0.3.2", optional = true }
